@@ -15,7 +15,7 @@
 4. Role Assignments
  - Jacob Johnson (PM)
  - Nick Buono (Developer)
- - Jacob Utecht (Developer)
+ - Jacob Utecht (Lead Developer)
  - Evan Perez (Developer)
  - John Daggs (Developer)
 
