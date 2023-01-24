@@ -38,3 +38,4 @@
  - Web application
 
 8. Implementation
+ - We will be using Flutter as out web development tool
