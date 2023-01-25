@@ -38,4 +38,4 @@
  - Web application
 
 8. Implementation
- - We will be using Flutter as our web development tool. Flutter uses Dart as the primary programming language. We decided to use Flutter because it seemed easy for beginners to pick up and the Dart language is similar to the likes of Java and other curly brace languages.
+ - We will be using Flutter as our web development tool. Flutter uses Dart as its primary programming language. We decided to use Flutter because it seemed easy for beginners to pick up and the Dart language is similar to the likes of Java and other object oriented languages.
