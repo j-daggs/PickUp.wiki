@@ -20,7 +20,7 @@
  - John Daggs (Developer)
 
 5. Feature List
- - User can create an account/profile with sports interests and skill level
+ - User can create an account/profile and log in
  - Users can create a pickup event (acts like a post)
  - Users location to see pickup events in your area based on distance from other users
  - Users can show interest in a pickup event
