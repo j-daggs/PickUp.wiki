@@ -25,7 +25,7 @@ Create User Account - [[ prototype | Prototypes#Create user account ]]
 5. Feature List
  - User can create an account/profile and log in 
  - Users can create a pickup event (acts like a post)
- - Users location to see pickup events in your area based on distance from other users
+ - Users location to see pickup events in your area based on distance from events
  - Users can show interest in a pickup event
  - Users can comment on a pickup event
  - Users can share a posted pickup event
