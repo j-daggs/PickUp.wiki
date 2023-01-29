@@ -80,6 +80,8 @@ System Actions/Reactions
 Created by:
 - Everyone
 
+<img width="165" alt="viewEvent" src="https://user-images.githubusercontent.com/111794484/215352339-66e00388-e2a4-4af2-9a9c-d83bd1632ac0.png">
+
 Features Covered:
 - Users can show interest in selected event, can comment on selected event, view event in more detail than home page
 
