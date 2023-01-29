@@ -52,6 +52,8 @@ System Actions/Reaction
 Created by:
 - Everyone
 
+<img width="218" alt="homeScreen" src="https://user-images.githubusercontent.com/111794484/215351629-066ea4f3-404d-45a4-b704-f18c2f4360df.png">
+
 Features Covered:
 - Users creating pickup events, viewing other people's pickup events. Filtering events based on sport
 
