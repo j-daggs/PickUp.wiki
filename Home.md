@@ -1,6 +1,6 @@
 ### Feature Pages
-Create User Account - [[ prototype | Prototypes#Create user account ]]
-Login Page - [[ prototype | Prototypes#Login Page ]]
+* Create User Account - [[ prototype | Prototypes#Create user account ]]
+* Login Page - [[ prototype | Prototypes#Login Page ]]
 
 ### Project Details
 1. Project Definition
