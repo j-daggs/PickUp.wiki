@@ -1,6 +1,7 @@
 ### Feature Pages
 * [[ Create User Account| Prototypes#Create user account ]]
 * [[ Login Page| Prototypes#Login Page ]]
+* [[ Home Page| Prototypes#Home Page ]]
 
 ### Project Details
 1. Project Definition
