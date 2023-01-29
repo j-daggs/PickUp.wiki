@@ -22,11 +22,10 @@
 5. Feature List
  - User can create an account/profile with sports interests and skill level
  - Users can create a pickup event (acts like a post)
- - Uses location to see pickup events in your area based on distance from other users
+ - Users location to see pickup events in your area based on distance from other users
  - Users can show interest in a pickup event
  - Users can comment on a pickup event
  - Users can share a posted pickup event
- - Users can add other users as friends
 
 6. Data Required
  - We will need users contact information, email, phone number
