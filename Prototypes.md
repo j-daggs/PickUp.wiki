@@ -28,6 +28,8 @@ System Actions/Reactions
 Created by:
 - Nick, Jacob U, Evan, Jacob J, John
 
+<img width="197" alt="loginScreen" src="https://user-images.githubusercontent.com/111794484/215350615-b34a682a-b120-4f82-b64a-eed37e5454db.png">
+
 Features Covered:
 - User Login
 
