@@ -74,3 +74,26 @@ System Actions/Reactions
 - Action 1: System pulls up event page with information
 - Action 2: System filters current events and displays event corresponding with filter user has selected
 - Action 3: System logs out current user and redirects to login page
+
+## View Event Page
+
+Created by:
+- Everyone
+
+Features Covered:
+- Users can show interest in selected event, can comment on selected event, view event in more detail than home page
+
+Scenarios:
+- Scenario 1: User wants to show interest in an event
+- Scenario 2: User accidentally comments on an event
+
+Data Required:
+- Selected event details, User's name for comments
+
+User Actions:
+- User clicks show interest button to notify other users of potential interest
+- User comments on selected post
+
+System Actions/Reactions
+- Action 1: System increments interest counter by 1
+- Action 2: System displays users comment
