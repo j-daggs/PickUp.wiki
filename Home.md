@@ -2,6 +2,7 @@
 * [[ Create User Account| Prototypes#Create user account ]]
 * [[ Login Page| Prototypes#Login Page ]]
 * [[ Home Page| Prototypes#Home Page ]]
+* [[ View Event Page| Prototypes#View Event Page ]]
 
 ### Project Details
 1. Project Definition
