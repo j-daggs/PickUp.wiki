@@ -20,3 +20,27 @@ User Actions
 
 System Actions/Reactions
 - Action 1: Notification of successful account creation, redirect to login screen
+
+
+
+## Login Page
+
+Created by:
+- Nick, Jacob U, Evan, Jacob J, John
+
+Features Covered:
+- User Login
+
+Scenarios
+- Scenario 1: User successfully logs in and is redirected to main page
+- Scenario 2: User submits invalid email or password and is prompted to re-enter information
+
+Data Required
+- User information
+
+User Actions
+- User submits email and password and hits login button
+
+System Actions/Reaction
+- System checks database for correct login information, and if there is a match, user is successfully logged in and taken to main page
+- If invalid information is entered, user is prompted to re-enter valid information
