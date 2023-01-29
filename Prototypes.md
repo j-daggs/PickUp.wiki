@@ -46,3 +46,29 @@ User Actions
 System Actions/Reaction
 - System checks database for correct login information, and if there is a match, user is successfully logged in and taken to main page
 - If invalid information is entered, user is prompted to re-enter valid information
+
+## Home Page
+
+Created by:
+- Everyone
+
+Features Covered:
+- Users creating pickup events, viewing other people's pickup events. Filtering events based on sport
+
+Scenarios:
+- Scenario 1: User wants to filter events, create an event, or view an event
+- Scenario 2: User wants to log out 
+- Scenario 3: (STILL NEED FAILURE SCENARIO)
+
+Data Required:
+- All necessary events and corresponding event information
+
+User Actions:
+- Action 1: User clicks to view an event
+- Action 2: User clicks to filter event feed
+- Action 3: User clicks profile icon to submit logout request
+
+System Actions/Reactions
+- Action 1: System pulls up event page with information
+- Action 2: System filters current events and displays event corresponding with filter user has selected
+- Action 3: System logs out current user and redirects to login page
