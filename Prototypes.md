@@ -116,6 +116,10 @@ Created by:
 Features Covered
 - Users can create different pickup events
 
+Scenarios:
+- Scenario 1: User submits all information and waits for event confirmation
+- Scenario 2: User forgets to submit required information such as event location or date/time
+
 Data Required
 - Location of event, user selected sport, description of event, data and time of event
 
@@ -126,3 +130,4 @@ User Actions:
 System Actions/Reactions
 - Action 1: System creates event, notifies user of creation and displays event in users home feed
 - Action 2: System cancels event creation and redirects user back to home page
+- Action 3: System will detect missing information, prevent user from submitting event, and prompt user to enter all required information
