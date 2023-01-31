@@ -100,3 +100,22 @@ User Actions:
 System Actions/Reactions
 - Action 1: System increments interest counter by 1
 - Action 2: System displays users comment
+
+## Create Event Page
+
+Created by:
+- Everyone
+
+Features Covered
+- Users can create different pickup events
+
+Data Required
+- Location of event, user selected sport, description of event, data and time of event
+
+User Actions:
+- Action 1: User enters relevant information and confirms event
+- Action 2: User cancels event creation and is directed back to home page
+
+System Actions/Reactions
+- Action 1: System creates event, notifies user of creation and displays event in users home feed
+- Action 2: System cancels event creation and redirects user back to home page
