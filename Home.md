@@ -3,6 +3,7 @@
 * [[ Login Page| Prototypes#Login Page ]]
 * [[ Home Page| Prototypes#Home Page ]]
 * [[ View Event Page| Prototypes#View Event Page ]]
+* [[ Create Event Page| Prototypes#Create Event Page ]]
 
 ### Project Details
 1. Project Definition
