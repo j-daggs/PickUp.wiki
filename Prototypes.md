@@ -20,6 +20,7 @@ User Actions
 
 System Actions/Reactions
 - Action 1: Notification of successful account creation, redirect to login screen
+- Action 2: Notification of unsuccessful account creation, notification to re-enter valid information
 
 
 
