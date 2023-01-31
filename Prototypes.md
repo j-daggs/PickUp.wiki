@@ -106,6 +106,8 @@ System Actions/Reactions
 Created by:
 - Everyone
 
+<img width="173" alt="newEvent" src="https://user-images.githubusercontent.com/111794484/215833034-4db2c6c3-b5cc-408e-8142-052ed325879f.png">
+
 Features Covered
 - Users can create different pickup events
 
