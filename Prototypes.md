@@ -20,7 +20,7 @@ Data Required
 - Email and password from user
 
 User Actions
-- Action 1: user submits email and password 
+- Action 1: The user submits email and password 
 
 System Actions/Reactions
 - Action 1: Notification of successful account creation, redirect to login screen
@@ -39,8 +39,8 @@ Features Covered:
 - User Login
 
 Scenarios
-- Scenario 1: User successfully logs in and is redirected to main page
-- Scenario 2: User submits invalid email or password and is prompted to re-enter information
+- Scenario 1: The user successfully logs in and is redirected to main page
+- Scenario 2: The user submits invalid email or password and is prompted to re-enter information
 
 Data Required
 - User information
@@ -63,17 +63,17 @@ Features Covered:
 - Users creating pickup events, viewing other people's pickup events. Filtering events based on sport
 
 Scenarios:
-- Scenario 1: User wants to filter events, create an event, or view an event
-- Scenario 2: User wants to log out 
-- Scenario 3: Users connection fails or disconnects
+- Scenario 1: The user clicks to filter events, create an event, or view an event
+- Scenario 2: The user clicks to log out from the home page and is taken back to login screen 
+- Scenario 3: The users connection fails or is disconnected
 
 Data Required:
 - All necessary events and corresponding event information
 
 User Actions:
-- Action 1: User clicks to view an event
-- Action 2: User clicks to filter event feed
-- Action 3: User clicks profile icon to submit logout request
+- Action 1: The user clicks to view an event
+- Action 2: The user clicks to filter event feed
+- Action 3: The user clicks profile icon to submit logout request
 
 System Actions/Reactions
 - Action 1: System pulls up event page with information
@@ -92,8 +92,8 @@ Features Covered:
 - Users can show interest in selected event, can comment on selected event, view event in more detail than home page
 
 Scenarios:
-- Scenario 1: User wants to show interest in an event
-- Scenario 2: User accidentally comments on an event
+- Scenario 1: The user shows clicks to show interest in attending an event
+- Scenario 2: The user accidentally brings up the comment feature on an event
 
 Data Required:
 - Selected event details, User's name for comments
