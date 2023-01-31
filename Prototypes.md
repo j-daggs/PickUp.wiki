@@ -61,7 +61,7 @@ Features Covered:
 Scenarios:
 - Scenario 1: User wants to filter events, create an event, or view an event
 - Scenario 2: User wants to log out 
-- Scenario 3: (STILL NEED FAILURE SCENARIO)
+- Scenario 3: Users connection fails or disconnects
 
 Data Required:
 - All necessary events and corresponding event information
@@ -75,6 +75,7 @@ System Actions/Reactions
 - Action 1: System pulls up event page with information
 - Action 2: System filters current events and displays event corresponding with filter user has selected
 - Action 3: System logs out current user and redirects to login page
+- Action 4: System displays connection lost notification and asks user to refresh
 
 ## View Event Page
 
