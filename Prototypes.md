@@ -1,6 +1,6 @@
 ## Create account page
 Created by:
-- Nick, Jacob U, John
+- Everyone
 
 Features Covered
 - Account Creation
@@ -26,7 +26,7 @@ System Actions/Reactions
 ## Login Page
 
 Created by:
-- Nick, Jacob U, Evan, Jacob J, John
+- Everyone
 
 <img width="197" alt="loginScreen" src="https://user-images.githubusercontent.com/111794484/215350615-b34a682a-b120-4f82-b64a-eed37e5454db.png">
 
