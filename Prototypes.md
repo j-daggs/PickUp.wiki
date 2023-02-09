@@ -60,7 +60,8 @@ Created by:
 <img width="218" alt="homeScreen" src="https://user-images.githubusercontent.com/111794484/215351629-066ea4f3-404d-45a4-b704-f18c2f4360df.png">
 
 Features Covered:
-- Users creating pickup events, viewing other people's pickup events. Filtering events based on sport
+- Users creating pickup events, viewing other people's pickup events. 
+- Filtering events based on sport type, skill level, if the user has show interest, date
 
 Scenarios:
 - Scenario 1: The user clicks to filter events, create an event, or view an event
@@ -68,7 +69,8 @@ Scenarios:
 - Scenario 3: The users connection fails or is disconnected
 
 Data Required:
-- All necessary events and corresponding event information
+- All necessary events and corresponding event information which includes sport type, skill level, location, time, date, description
+
 
 User Actions:
 - Action 1: The user clicks to view an event
