@@ -28,10 +28,10 @@
  - John Daggs (Developer)
 
 5. Feature List
- - User can create an account/profile and log in * [[ Create User Account| Prototypes#Create user account ]]
- - Users can create a pickup event (acts like a post)
+ - User can create an account/profile and log in [[ Create User Account| Prototypes#Create user account ]]
+ - Users can create a pickup event (acts like a post) [[ Create Event Page| Prototypes#Create Event Page ]]
  - Users location to see pickup events in your area based on distance from events
- - Users can show interest in a pickup event
+ - Users can show interest in a pickup event [[ View Event Page| Prototypes#View Event Page ]]
  - Users can comment on a pickup event
  - Users can share a posted pickup event
 
