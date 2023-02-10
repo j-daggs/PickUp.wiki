@@ -32,8 +32,8 @@
  - Users can create a pickup event (acts like a post) [[ Create Event Page| Prototypes#Create Event Page ]]
  - Users location to see pickup events in your area based on distance from events
  - Users can show interest in a pickup event [[ View Event Page| Prototypes#View Event Page ]]
- - Users can comment on a pickup event
- - Users can share a posted pickup event
+ - Users can comment on a pickup event [[ View Event Page| Prototypes#View Event Page ]]
+ - Users can share a posted pickup event [[ View Event Page| Prototypes#View Event Page ]]
 
 6. Data Required
  - We will need users contact information, email, phone number
