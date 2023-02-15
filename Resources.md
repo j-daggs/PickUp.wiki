@@ -1,3 +1,22 @@
+# Install Flutter (and VSCode)
+[Install Flutter](https://docs.flutter.dev/get-started/install) using the correct operating system version. This page will also have the steps to follow to get Flutter completely set up.    
+You will also need to [install Android Studio](https://developer.android.com/studio?gclid=CjwKCAiA_6yfBhBNEiwAkmXy52rTmTAI3_lq9MNno1ZEnSxtidGpFPzjuLFLz066SHqNiT5I7qC5ChoCo2cQAvD_BwE&gclsrc=aw.ds).   
+**For Mac users:** you will need to install Xcode if your Mac does not already have it. It is in the App Store.
+This [video](https://www.youtube.com/watch?v=Dak3912YhYk) helped me get everything working on Mac.  
+***
+VSCode is a great IDE to use with Flutter because it already has plugins for Flutter and for Dart. You can install it [here](https://code.visualstudio.com/). You can follow the steps on this [Geeks for Geeks link](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwj0us6P3Jb9AhXCkYkEHeiLDDAQFnoECA0QAQ&url=https%3A%2F%2Fwww.geeksforgeeks.org%2Fhow-to-install-flutter-on-visual-studio-code%2F&usg=AOvVaw1Hg2ASzftKl0y2e6LCuxMr) or [this short YouTube video](https://www.youtube.com/watch?v=vBgCgHBMR3c) (3:55) to get Flutter set up in VSCode. 
+
+
 # Flutter and Dart Tutorials 
-Flutter has their own YouTube channel with some good stater tutorials.
-* <iframe width="560" height="315" src="https://www.youtube.com/embed/xWV71C2kp38" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+Flutter has their own YouTube channel with some good stater tutorials:
+* [How do I make my first Flutter app](https://www.youtube.com/watch?v=xWV71C2kp38&list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k&index=2) (10:38)
+* [What is a State?](https://www.youtube.com/watch?v=QlwiL_yLh6E&list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k&index=6) (6:53)
+* [Building scrolling experiences](https://www.youtube.com/watch?v=YY-_yrZdjGc&list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k&index=4) (37:33)
+* [Begin learning Flutter](https://www.youtube.com/playlist?list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k) playlist for their other tutorials  
+
+Code With Andrea on YouTube also has some good videos:
+* [Dart Beginners Course](https://www.youtube.com/playlist?list=PLNnAcB93JKV9YAl4QDygDEMfplrt5uUUx) playlist
+* [Dart Language](https://www.youtube.com/playlist?list=PLNnAcB93JKV_R1aZc7ZbQRsiEyeDLUpE-) playlist (This has much shorter videos)  
+
+Dart has a useful open source tool, called [DartPad](https://dartpad.dev/?) that allows you to play around with Dart on a web browser to get comfortable with the language. This [link](https://dart.dev/tools/dartpad) can show you how to use DartPad.  
+This is the official [Dart cheatsheet](https://dart.dev/guides/language/cheatsheet). This is a [Dart codelab](https://dart.dev/codelabs/dart-cheatsheet) you can follow that is based off the cheatsheet. 
