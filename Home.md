@@ -6,7 +6,7 @@
 * [[ Create Event Page| Prototypes#Create Event Page ]]
 
 ### Architecture Page
-* [[|Architecture ]]
+* [Architecture](https://github.com/UNCW-CSC-450/csc450-sp23-project-team-4/wiki/Architecture)
 
 ### Project Details
 1. Project Definition
