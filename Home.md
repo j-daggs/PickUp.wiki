@@ -1,4 +1,4 @@
-### Feature Pages
+### Feature Prototype Pages
 * [[ Create User Account| Prototypes#Create user account ]]
 * [[ Login Page| Prototypes#Login Page ]]
 * [[ Home Page| Prototypes#Home Page ]]
