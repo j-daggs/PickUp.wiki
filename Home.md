@@ -6,6 +6,7 @@
 * [[ Create Event Page| Prototypes#Create Event Page ]]
 
 ### Architecture Page
+* [[|Architecture ]]
 
 ### Project Details
 1. Project Definition
