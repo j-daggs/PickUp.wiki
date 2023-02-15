@@ -5,6 +5,8 @@
 * [[ View Event Page| Prototypes#View Event Page ]]
 * [[ Create Event Page| Prototypes#Create Event Page ]]
 
+### Architecture Page
+
 ### Project Details
 1. Project Definition
  - Our web app uses location services and social media features in order to connect people searching for an opportunity to play pickup sports in their local area. This would provide a platform for people to conveniently find others with similar skill levels that are interested in continuing their passion without the commitment of a league, and without the worry of a payment or costly fee.
