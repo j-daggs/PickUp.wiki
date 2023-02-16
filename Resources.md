@@ -19,4 +19,8 @@ Code With Andrea on YouTube also has some good videos:
 * [Dart Language](https://www.youtube.com/playlist?list=PLNnAcB93JKV_R1aZc7ZbQRsiEyeDLUpE-) playlist (This has much shorter videos)  
 
 Dart has a useful open source tool, called [DartPad](https://dartpad.dev/?) that allows you to play around with Dart on a web browser to get comfortable with the language. This [link](https://dart.dev/tools/dartpad) can show you how to use DartPad.  
-This is the official [Dart cheatsheet](https://dart.dev/guides/language/cheatsheet). This is a [Dart codelab](https://dart.dev/codelabs/dart-cheatsheet) you can follow that is based off the cheatsheet. 
+This is the official [Dart cheatsheet](https://dart.dev/guides/language/cheatsheet). This is a [Dart codelab](https://dart.dev/codelabs/dart-cheatsheet) you can follow that is based off the cheatsheet.   
+### Google Maps and Flutter  
+Flutter has a handy plugin for Google Maps. This [link](https://codelabs.developers.google.com/codelabs/google-maps-in-flutter#0) can show you how to implement Google Maps into the application.  
+# Firebase and Firestore  
+[Firebase](https://firebase.google.com/) is another Google resource for app development. The most useful/prominent solution that we should use is called [Firestore](https://firebase.google.com/products/firestore). This is essentially a cloud database that can hold all of the data we need such as images, usernames and passwords (with built-in authentication features), and ways to query the data. I have already created the Firebase project for us I will just need your emails to send you an invitation to join. Once we have our official project files created, I will follow this [link](https://www.digitalocean.com/community/tutorials/flutter-firebase-setup) to register our application with Firebase. 
