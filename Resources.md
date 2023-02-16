@@ -8,18 +8,19 @@ VSCode is a great IDE to use with Flutter because it already has plugins for Flu
 
 
 # Flutter and Dart Tutorials 
+Code With Andrea on YouTube also has some good to learn and understand the Dart language:
+* [Dart Beginners Course](https://www.youtube.com/playlist?list=PLNnAcB93JKV9YAl4QDygDEMfplrt5uUUx) playlist
+* [Dart Language](https://www.youtube.com/playlist?list=PLNnAcB93JKV_R1aZc7ZbQRsiEyeDLUpE-) playlist (This has much shorter videos)  
+
+Dart has a useful open source tool, called [DartPad](https://dartpad.dev/?) that allows you to play around with Dart on a web browser to get comfortable with the language. This [link](https://dart.dev/tools/dartpad) can show you how to use DartPad.  
+This is the official [Dart cheatsheet](https://dart.dev/guides/language/cheatsheet). This is a [Dart codelab](https://dart.dev/codelabs/dart-cheatsheet) you can follow that is based off the cheatsheet.
+
 Flutter has their own YouTube channel with some good stater tutorials:
 * [How do I make my first Flutter app](https://www.youtube.com/watch?v=xWV71C2kp38&list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k&index=2) (10:38)
 * [What is a State?](https://www.youtube.com/watch?v=QlwiL_yLh6E&list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k&index=6) (6:53)
 * [Building scrolling experiences](https://www.youtube.com/watch?v=YY-_yrZdjGc&list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k&index=4) (37:33)
 * [Begin learning Flutter](https://www.youtube.com/playlist?list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k) playlist for their other tutorials  
 
-Code With Andrea on YouTube also has some good videos:
-* [Dart Beginners Course](https://www.youtube.com/playlist?list=PLNnAcB93JKV9YAl4QDygDEMfplrt5uUUx) playlist
-* [Dart Language](https://www.youtube.com/playlist?list=PLNnAcB93JKV_R1aZc7ZbQRsiEyeDLUpE-) playlist (This has much shorter videos)  
-
-Dart has a useful open source tool, called [DartPad](https://dartpad.dev/?) that allows you to play around with Dart on a web browser to get comfortable with the language. This [link](https://dart.dev/tools/dartpad) can show you how to use DartPad.  
-This is the official [Dart cheatsheet](https://dart.dev/guides/language/cheatsheet). This is a [Dart codelab](https://dart.dev/codelabs/dart-cheatsheet) you can follow that is based off the cheatsheet.   
 ### Google Maps and Flutter  
 Flutter has a handy plugin for Google Maps. This [link](https://codelabs.developers.google.com/codelabs/google-maps-in-flutter#0) can show you how to implement Google Maps into the application.  
 # Firebase and Firestore  
