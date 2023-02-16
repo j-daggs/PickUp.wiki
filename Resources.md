@@ -11,7 +11,7 @@ VSCode is a great IDE to use with Flutter because it already has plugins for Flu
 Code With Andrea on YouTube has some good to learn and understand the Dart language:
 * [Dart Beginners Course](https://www.youtube.com/playlist?list=PLNnAcB93JKV9YAl4QDygDEMfplrt5uUUx) playlist
 * [Dart Language](https://www.youtube.com/playlist?list=PLNnAcB93JKV_R1aZc7ZbQRsiEyeDLUpE-) playlist (This has much shorter videos) 
-* **_This [link](https://www.youtube.com/watch?v=9Qi-mNYxRQI&list=PLNnAcB93JKV_R1aZc7ZbQRsiEyeDLUpE-&index=3) will help you set up classes in Dart_** 
+* **_This [video](https://www.youtube.com/watch?v=9Qi-mNYxRQI&list=PLNnAcB93JKV_R1aZc7ZbQRsiEyeDLUpE-&index=3) will help you set up classes in Dart._** 
 
 Dart has a useful open source tool, called [DartPad](https://dartpad.dev/?) that allows you to play around with Dart on a web browser to get comfortable with the language. This [link](https://dart.dev/tools/dartpad) can show you how to use DartPad.  
 This is the official [Dart cheatsheet](https://dart.dev/guides/language/cheatsheet). This is a [Dart codelab](https://dart.dev/codelabs/dart-cheatsheet) you can follow that is based off the cheatsheet.
