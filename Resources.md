@@ -8,7 +8,7 @@ VSCode is a great IDE to use with Flutter because it already has plugins for Flu
 
 
 # Flutter and Dart Tutorials 
-Code With Andrea on YouTube also has some good to learn and understand the Dart language:
+Code With Andrea on YouTube has some good to learn and understand the Dart language:
 * [Dart Beginners Course](https://www.youtube.com/playlist?list=PLNnAcB93JKV9YAl4QDygDEMfplrt5uUUx) playlist
 * [Dart Language](https://www.youtube.com/playlist?list=PLNnAcB93JKV_R1aZc7ZbQRsiEyeDLUpE-) playlist (This has much shorter videos)  
 
