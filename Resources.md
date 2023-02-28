@@ -23,6 +23,8 @@ Flutter has their own YouTube channel with some good stater tutorials:
 * [Begin learning Flutter](https://www.youtube.com/playlist?list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k) playlist for their other tutorials 
 
 ### _**[Creating a Flutter Web App](https://docs.flutter.dev/get-started/codelab-web)**_ 
+_**### [Flutter Codelab](https://codelabs.developers.google.com/codelabs/flutter-codelab-first#0)**_
+* The Flutter Codelab is a little bit easier to follow while also being a little more in depth 
 
 ### Google Maps and Flutter  
 Flutter has a handy plugin for Google Maps. This [link](https://codelabs.developers.google.com/codelabs/google-maps-in-flutter#0) can show you how to implement Google Maps into the application.  
