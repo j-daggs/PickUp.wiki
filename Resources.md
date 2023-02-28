@@ -20,7 +20,9 @@ Flutter has their own YouTube channel with some good stater tutorials:
 * [How do I make my first Flutter app](https://www.youtube.com/watch?v=xWV71C2kp38&list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k&index=2) (10:38)
 * [What is a State?](https://www.youtube.com/watch?v=QlwiL_yLh6E&list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k&index=6) (6:53)
 * [Building scrolling experiences](https://www.youtube.com/watch?v=YY-_yrZdjGc&list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k&index=4) (37:33)
-* [Begin learning Flutter](https://www.youtube.com/playlist?list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k) playlist for their other tutorials  
+* [Begin learning Flutter](https://www.youtube.com/playlist?list=PLjxrf2q8roU3wk7CDw4RfV3mEwOJbjx1k) playlist for their other tutorials 
+
+_**[Creating a Flutter Web App](https://docs.flutter.dev/get-started/codelab-web)**_ 
 
 ### Google Maps and Flutter  
 Flutter has a handy plugin for Google Maps. This [link](https://codelabs.developers.google.com/codelabs/google-maps-in-flutter#0) can show you how to implement Google Maps into the application.  
