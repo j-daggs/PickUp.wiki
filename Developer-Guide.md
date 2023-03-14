@@ -15,6 +15,7 @@
 **[Linting](https://dart.dev/tools/linter-rules)**
   * Flutter has their own Dart lints that we can use. https://github.com/flutter/flutter/blob/master/analysis_options.yaml is the configuration file we can use to update our `analysis_options.yaml` file and VSCode should automatically start using the new rules
   * The `dart analyze` command is another way to use the linter
+* add `flutter_lints: ^2.0.1` to `pubspec.yaml` dependencies
 
 **[Documentation](https://dart.dev/guides/language/effective-dart/documentation)**
 * format comments like sentences
