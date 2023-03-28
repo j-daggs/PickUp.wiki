@@ -14,4 +14,4 @@ What went well?
 What could be improved?
 - Documenting issues and associated US
 What will we commit to improve in the next sprint?
-- Better documentation/commenting in GitHub
+- Better documentation/commenting in source code and in GitHub
