@@ -7,3 +7,11 @@ What could be improved?
 
 What will we commit to improve in the next sprint?
 - Communication. PR much earlier. 
+
+## Sprint 2 Retrospective 3/28/23
+What went well?
+- Better communication this sprint. Not rushing to get branches merged night before due date. 
+What could be improved?
+- Documenting issues and associated US
+What will we commit to improve in the next sprint?
+- Better documentation/commenting in GitHub
