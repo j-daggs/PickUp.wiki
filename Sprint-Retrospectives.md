@@ -11,7 +11,25 @@ What will we commit to improve in the next sprint?
 ## Sprint 2 Retrospective 3/28/23
 What went well?
 - Better communication this sprint. Not rushing to get branches merged night before due date. 
+
 What could be improved?
+
 - Documenting issues and associated US
+
 What will we commit to improve in the next sprint?
+
 - Better documentation/commenting in source code and in GitHub
+
+## Sprint Retrospective 3
+
+What went well? 
+
+- Everybody stayed on task, accomplished some functionality updates and broke through individual obstacles. Good communication all around.
+
+What could be improved?
+
+- Commenting code. Not much else.
+
+What will we commit to improve in the next sprint?
+
+- NEED TO COMMENT CODE
