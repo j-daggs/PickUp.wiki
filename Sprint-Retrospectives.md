@@ -33,3 +33,17 @@ What could be improved?
 What will we commit to improve in the next sprint?
 
 - NEED TO COMMENT CODE
+
+## Sprint Retrospective 4
+
+What went well?
+
+- Small functionality was implemented without issue. 
+
+What could be improved?
+
+- Not much, more communication would be nice.
+
+What will we commit to improve?
+
+- Not procrastinating to the last minute.
