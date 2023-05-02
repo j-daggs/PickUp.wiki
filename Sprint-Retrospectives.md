@@ -47,3 +47,17 @@ What could be improved?
 What will we commit to improve?
 
 - Not procrastinating to the last minute.
+
+## Sprint Retrospective 5
+
+What went well?
+
+- More went wrong than went well. Testing has been a major issue.
+
+What could be improved?
+
+- Not much, procrastination was probably an issue
+
+What will we commit to improve?
+
+- Better communication
